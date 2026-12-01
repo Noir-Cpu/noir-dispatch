@@ -19,7 +19,7 @@
     "e2e": "playwright test"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
+    "@axe-core/playwright": "^4.14.1",
     "@playwright/test": "^1.65.1",
     "drizzle-orm": "^0.45.4",
     "typescript": "^5.6.0",
