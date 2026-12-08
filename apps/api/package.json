@@ -17,8 +17,8 @@
     "@noir/db": "*",
     "@noir/engine": "*",
     "@noir/sim": "*",
-    "@sentry/cloudflare": "^11.20.0",
-    "better-auth": "^1.7.28",
+    "@sentry/cloudflare": "^11.23.0",
+    "better-auth": "^1.7.29",
     "drizzle-orm": "^0.45.4",
     "hono": "^4.13.23",
     "ws": "^8.23.1",
@@ -30,6 +30,6 @@
     "@types/ws": "^8.5.0",
     "tsx": "^4.19.0",
     "vitest": "^5.1.2",
-    "wrangler": "^4.169.0"
+    "wrangler": "^4.171.0"
   }
 }
